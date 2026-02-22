@@ -1,0 +1,9 @@
+{
+  "name": "No Ripple Animation",
+  "description": "Removes the ripple animation when entering Overview using the hot corner.",
+  "uuid": "no-ripple-animation@fabcaran",
+  "shell-version": [
+    "49"
+  ],
+  "version": 1
+}
