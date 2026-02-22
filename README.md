@@ -7,7 +7,7 @@ A simple, lightweight GNOME Shell extension that removes the ripple animation wh
 
 ## Installation
 
-The easiest way to install is through the official [GNOME Extensions website](#) *(link will be added soon)*.
+The easiest way to install is through the official [GNOME Extensions website](https://extensions.gnome.org/extension/9401/no-ripple-animation/).
 
 ### Manual Installation
 1. Download or clone this repository.
