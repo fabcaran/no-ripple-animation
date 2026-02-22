@@ -21,8 +21,6 @@ import { Ripples } from 'resource:///org/gnome/shell/ui/ripples.js';
 export default class RemoveRippleExtension extends Extension {
     enable() {
         this._injectionManager = new InjectionManager();
-        
-        // Agora miramos direto na classe Ripples e anulamos a função que dá o "play" na animação
         this._injectionManager.overrideMethod(Ripples.prototype, 'playAnimation', () => {
             return function() {}; 
         });
